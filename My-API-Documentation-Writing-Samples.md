@@ -34,7 +34,7 @@ End-point for this operation:
 ### Responses
 Responses will return standard codes.
 
-Code `200: OK`
+- Code `200: OK`
 
 `{`
     `"object": "balance",`
@@ -76,6 +76,6 @@ Code `200: OK`
 
 ### Parameters
 
-parameter1 - this is when you should use it; type; optional/mandatory; do we have prefixed variables. Enter an example
+- parameter1 - this is when you should use it; type; optional/mandatory; do we have prefixed variables. Enter an example
 
 
