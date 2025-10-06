@@ -29,6 +29,6 @@ You can use the balance request to fine out what the available balance on a cred
 GET operation is only possible for this request!
 End-point for this operation:
 
-**{{baseUrl}}/v1/balance**
+`{{baseUrl}}/v1/balance`
 
 
