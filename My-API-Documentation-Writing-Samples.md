@@ -26,7 +26,7 @@ What you can do using the Stripe API?
 ### Balance
 You can use the balance request to fine out what the available balance on a credit card..
 
-GET operation is only possible for this request!
+`GET` operation is only possible for this request!
 End-point for this operation:
 
 `{{baseUrl}}/v1/balance`
