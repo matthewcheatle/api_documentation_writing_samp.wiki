@@ -34,7 +34,7 @@ End-point for this operation:
 #### Responses
 Responses will return standard codes.
 
-- Code `200: OK`
+- Response Code `200: OK`
 
 `{`
     `"object": "balance",`
