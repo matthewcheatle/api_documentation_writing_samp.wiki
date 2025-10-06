@@ -1,0 +1,27 @@
+This is the technical writing portfolio of Matthew Cheatle
+
+
+# Sample Stripe API Documentation
+## Introduction
+ -> what is Stripe, What's this API all about? Use this API for finance management of online stores
+## How to Connect to the Stripe API
+... To connect to thee Stripe API, you need to use the https://api.stripe.com base URL.
+You also need to register for an account on stripe.com, to be able to get full access...
+
+## How to Authenticate to the Stripe API
+Go to Stipe and obtain the API key
+Stripe API supports the following types of authentication:
+- bearer token ....
+Example 
+"Authentication: Bearer sk_test_vfddfskfdrfdsksdfazknvew453vc ol4erwt4r433rclk43rl43rlj43l443c4"
+
+## Requests and Responses of the Stripe API
+What are the requests you can use....
+What you can expect as a response......
+
+## Functionality
+What you can do using the Stripe API?
+- Check the balance on a credit card
+- ....
+
+
