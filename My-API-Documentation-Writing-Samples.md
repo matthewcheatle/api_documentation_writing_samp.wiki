@@ -74,7 +74,7 @@ Code `200: OK`
 `}`
 
 
-### Parameters:
+### Parameters
 
 parameter1 - this is when you should use it; type; optional/mandatory; do we have prefixed variables. Enter an example
 
