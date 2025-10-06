@@ -31,7 +31,7 @@ End-point for this operation:
 
 `{{baseUrl}}/v1/balance`
 
-### Responses
+#### Responses
 Responses will return standard codes.
 
 - Code `200: OK`
